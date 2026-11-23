@@ -1,37 +1,23 @@
 {
  "school": "Richland Elementary",
  "source": "https://smusd.yumyummi.com/webapp/richland-elementary/weekly/lunch",
- "fetched": "2026-11-16T22:36:28+00:00",
- "weekStart": "2026-11-16",
+ "fetched": "2026-11-23T11:55:59+00:00",
+ "weekStart": "2026-11-23",
  "days": {
-  "2026-11-16": [
-   "Chicken Poppers w Smiley Potatoes 3rd-5th grade",
-   "Chicken Poppers W/Smiley Potatoes TK-2",
-   "Stuffed Crust Cheese Pizza (V)",
-   "Stuffed Crust Pepperoni Pizza (P)"
+  "2026-11-23": [
+   "No School Today - Enjoy your break"
   ],
-  "2026-11-17": [
-   "Cheesy Pull-Aparts",
-   "PlantBorn Soft Taco",
-   "PlantBorn Street Tacos",
-   "Carnitas Street Tacos (pork)"
+  "2026-11-24": [
+   "No School Today - Enjoy your break"
   ],
-  "2026-11-18": [
-   "Cheese Quesadilla",
-   "Chef`s Salad With Whole Grain Crackers",
-   "Chicken Taquito 192 E",
-   "Mandarin Orange Chicken With Whole Grain Brown Rice"
+  "2026-11-25": [
+   "No School Today - Enjoy your break"
   ],
-  "2026-11-19": [
-   "Mini Corn Dogs",
-   "Spaghetti with Homemade Beef Meat Sauce",
-   "Spaghetti with PlantBorn Pasta Sauce",
-   "Garlic Knot"
+  "2026-11-26": [
+   "No School Today - Enjoy your break"
   ],
-  "2026-11-20": [
-   "Spicy Chicken 181 E/H",
-   "Crispy chicken Sandwich",
-   "Cavatappi, Three Cheese & Garlic Knot"
+  "2026-11-27": [
+   "No School Today - Enjoy your break"
   ]
  }
 }
