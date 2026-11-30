@@ -1,23 +1,36 @@
 {
  "school": "Richland Elementary",
  "source": "https://smusd.yumyummi.com/webapp/richland-elementary/weekly/lunch",
- "fetched": "2026-11-24T00:27:31+00:00",
- "weekStart": "2026-11-23",
+ "fetched": "2026-11-30T13:03:19+00:00",
+ "weekStart": "2026-11-30",
  "days": {
-  "2026-11-23": [
-   "No School Today - Enjoy your break"
+  "2026-11-30": [
+   "Chicken n Waffle",
+   "Personal Pan Cheese",
+   "Personal Pan Pepperoni"
   ],
-  "2026-11-24": [
-   "No School Today - Enjoy your break"
+  "2026-12-01": [
+   "Beef Nachos",
+   "Bosco 1 Stick",
+   "Bosco Stick 2",
+   "PlantBorn Nachos"
   ],
-  "2026-11-25": [
-   "No School Today - Enjoy your break"
+  "2026-12-02": [
+   "Chicken Teriyaki strips & Rice",
+   "Hummus with String Cheese, Sunflower Seeds & Whole Grain Crackers (V)",
+   "Cheese Pizza Crunchers"
   ],
-  "2026-11-26": [
-   "No School Today - Enjoy your break"
+  "2026-12-03": [
+   "Homestyle Chili Tots",
+   "Bean & Cheese Burrito",
+   "Pulled Pork Barbecue Sliders.M.H)"
   ],
-  "2026-11-27": [
-   "No School Today - Enjoy your break"
+  "2026-12-04": [
+   "Cheeseburger Grass-Fed",
+   "Hamburger Grass-Fed",
+   "Lunch you will receive one of the following Entrees",
+   "Soft Pretzel with Cheese",
+   "Grilled Cheese Sandwich (V)"
   ]
  }
 }
